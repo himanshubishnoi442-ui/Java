@@ -14,6 +14,8 @@ This repository contains my Java programming practice, lab experiments, and fund
 7. Armstrong Number
 8. Fibonacci Series
 9. Multiplication Table
+10. my portfolio
+11. random number guess
 
 ### Java Programming Fundamentals
 1. Data Types and Variables
@@ -24,6 +26,7 @@ This repository contains my Java programming practice, lab experiments, and fund
 6. Break and Continue Statements
 7. While Loop
 8. Do-While Loop
+9. scanner class
 
 ## Technologies Used
 - Java
